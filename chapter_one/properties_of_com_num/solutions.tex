@@ -1,0 +1,153 @@
+\documentclass[12pt]{article}
+
+\input{../../preamble.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\title{Properties of Complex Numbers}
+	\author{Solutions by: raindrops\_drop}
+	\date{December 17, 2026}
+	\maketitle
+	
+	\section*{Exercises}
+	
+	\exnumber{1.} Solve the following equations:
+	\begin{enumerate}[label=(\alph*)]
+		\item $z^5 - 2 = 0$
+		\item $z^4 + i = 0$
+	\end{enumerate}
+	
+	\exnumber{2.} Solve the following equations:
+	\begin{enumerate}[label=(\alph*)]
+		\item $z^6 + 8 = 0$
+		\item $z^3 - 4 = 0$
+	\end{enumerate}
+	
+	\exnumber{3.} What is the complex conjugate of $(3 + 8i)^4/(1 + i)^{10}?$
+	
+	\exnumber{4.} What is the complex conjugate of $(8 - 21)^{10}/(4 + 6i)^{5}?$
+	
+	\exnumber{5.} Express $\cos 5x$ and $\sin 5x$ in terms of $\cos x$ and $\sin x$.
+	
+	\exnumber{6.} Express $\cos 6x$ and $\sin 6x$ in terms of $\cos x$ and $\sin x$.
+	
+	\exnumber{7.} Find the absolute value of $[i(2 + 3i)(5 - 2i)]/(-2-i)$.
+	
+	\exnumber{8.} Find the absolute value of $(2 - 3i)^2 / (8 + 6i)^2$.
+	
+	\exnumber{9.} Let $w$ be an $n$th root of unity, $w \neq 1$. Show that 
+	$1 + w + w^2 + \cdots + w^{n - 1} = 0$.
+	
+	\exnumber{10.} Show that the roots of a polynomial with real coefficients
+	occur in conjugate pairs.
+	
+	\exnumber{11.} If $a, b \in \CC$, prove the \textit{parallelogram identity}
+	$\lvert a - b \rvert^2 + \lvert a + b \rvert^2 = 2 (\lvert a \rvert^2 + 
+	\lvert b \rvert^2)$.
+	
+	\exnumber{12.} Interpret the identity in \textbf{11} geometrically.
+	
+	\exnumber{13.} When does the equality hold in the triangle inequality 
+	$\lvert z_1 + z_2 + \cdots + z_n \rvert \leq \lvert z_1 \rvert + \lvert z_2 
+	\rvert + \cdots + \lvert z_n \rvert$? Interpret your result geometrically.
+	
+	\exnumber{14.} Assuming either $\lvert z \rvert = 1$ or $\lvert w \rvert = 1$
+	and $\bar{z}w \neq 1$, prove that 
+	\begin{equation*}
+		\left\lvert \frac{z - w}{1 - \bar{z}w}\right\rvert = 1
+	\end{equation*}
+	
+	\exnumber{15.} Does $z^2 = \lvert z \rvert^2$? If so, prove this equality.
+	If not, for what $z$ is it true?
+	
+	\exnumber{16.} Letting $z = x + yi$, prove that $\lvert x\rvert + 
+	\lvert y\rvert \leq \sqrt{2} \,\lvert z\rvert$ 
+	
+	\exnumber{17.} Let $z = a + bi$ and $z' = a' + b'i$. Prove that 
+	$\lvert zz'\rvert = \lvert z \rvert \lvert z'\rvert$ by evaluating 
+	each side.
+	
+	\exnumber{18.} Prove the following:
+	\begin{enumerate}[label=(\alph*)]
+		\item $\arg \bar{z} = -\arg z \mod {2\pi}$
+		\item $\arg(z/w) = \arg z - \arg w \mod {2\pi}$
+		\item $\lvert z\rvert = 0$ if and only if $z = 0$
+	\end{enumerate}
+	
+	\exnumber{19.} What is th equation of the circle with radius 3 and center
+	$8 + 5i$ in complex notation?
+	
+	\exnumber{20.} Using the formula $z^{-1} = \bar{z} / \lvert z\rvert^2$,
+	show how to construct $z^{-1}$ geometrically.
+	
+	\exnumber{21.} Describe the set of all $z$ such that $\Im (z + 5) = 0$.
+	
+	\exnumber{22.} Prove Lagrange's identity:
+	\begin{equation*}
+		\left\lvert \sum_{k = 1}^{n} z_kw_k\right\rvert^2 = 
+		\left(\sum_{k = 1}^n \lvert z_k\rvert^2\right) 
+		\left(\sum_{k=1}^n \lvert w_k\rvert^2\right) - 
+		\sum_{k < j} \lvert z_k\bar{w}_j - z_j\bar{w}_k\rvert
+	\end{equation*}
+	Deduce the Cauchy Inequality from your proof.
+	
+	\exnumber{23.} Find the maximum of $\lvert z^n + a\rvert$ for those
+	$z$ with $\lvert z\rvert = 1$.
+	
+	\exnumber{24.} Compute the least upper bound of the following set of real
+	numbers: $\{\Re(iz^3 + 1) \mid \lvert z\rvert < 2\}$.
+	
+	\exnumber{25.} Prove Lagrange's trigonometric identity:
+	\begin{equation*}
+		1 + \cos\theta + \cos 2\theta + \cdots + \cos n\theta = 
+		\frac{1}{2} + \frac{\sin\left(n + \frac{1}{2}\right)\theta}
+		{2 \sin \frac{\theta}{2}}
+	\end{equation*}
+	Assume that $\sin(\theta/2) \neq 0$.
+	
+	\exnumber{26.} Suppose that the complex numbers $z_1, z_2, z_3$ satisfy the 
+	equation
+	\begin{equation*}
+		\frac{z_2 - z_1}{z_3 - z_1} = \frac{z_1 - z_3}{z_2 - z_3}
+	\end{equation*}
+	Prove that $\lvert z_2 - z_1\rvert = \lvert z_3 - z_1\rvert = 
+	\lvert z_2 - z_3\rvert$. [Hint: Argue geometrically, interpreting 
+	the meaning of each statement.]
+	
+	\exnumber{27.} Give the necessary and sufficient condition for
+	\begin{enumerate}[label=(\alph*)]
+		\item $z_1, z_2, z_3$ to lie on a straight line
+		\item $z_1, z_2, z_3, z_4$ to lie on a straight line or a circle
+	\end{enumerate}
+	
+	\exnumber{28.} Prove the identity
+	\begin{equation*}
+		\sin \frac{\pi}{n} \sin \frac{2\pi}{n} \cdots 
+		\sin \frac{(n - 1)\pi}{n} = \frac{n}{2^{n - 1}}.
+	\end{equation*}
+	[Hint: The given product can be written as $1/2^{n - 1}$ times the product
+	of the nonzero roots of the polynomial $(1 - z)^n - 1$].
+	
+	\exnumber{29.} Let $w$ be an $n$th root of unity, $w \neq 1$.
+	Evaluate $1 + 2w + 3w^2 + \cdots + nw^{n - 1}$.
+	
+	\exnumber{30.} The correspondence of the complex number $z = a + bi$ with
+	the matrix $\mat{a & -b \\ b & a} = \phi_z$, Show that
+	\begin{enumerate}[label=(\alph*)]
+		\item $\phi_{zw} = \phi_z \phi_w$
+		\item $\phi_{z + w} = \phi_z + \phi_w$
+		\item $\phi_1 = \mat{1 & 0 \\ 0 & 1}$ 
+		\item $\lambda \phi_z = \phi_{\lambda z}$ if $\lambda$ is real
+		\item $\phi{\bar{z}} = (\phi_z)^T$
+		\item $\phi_{1/z} = \phi_{z^{-1}}$
+		\item $z$ is real if and only if $phi_z = (\phi_z)^{T}$
+		\item $\lvert z\rvert = 1$ if and only if $\phi_z$ is an
+		orthogonal matrix
+	\end{enumerate}
+	
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end{document}%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
