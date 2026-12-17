@@ -1,0 +1,104 @@
+% setting margins for the document
+\usepackage[letterpaper, margin=1.1in]{geometry}
+
+\usepackage[T1]{fontenc}
+% packages used for the various math commands
+\usepackage{amsmath, amsthm, amssymb,enumitem}
+
+% setting up the font
+\usepackage{libertinus-type1}
+\usepackage{libertinust1math}
+
+% adjusting in-word spacing
+\usepackage{microtype}
+
+\usepackage{parskip}
+\usepackage{etoolbox}
+
+% setting custom margins for enumerate and itemizaed lists
+\setlist[enumerate]{parsep=1pt plus 4pt,topsep=3pt plus 4pt, itemsep=2ex}
+\setlist[itemize]{parsep=0pt plus 4pt,topsep=3pt plus 4pt,itemsep=.5ex}
+
+\leftmargini=5.5ex
+\leftmarginii=3.5ex
+
+
+%For separated lists with consecutive numbering
+\newcounter{separated}
+\newcommand{\excise}[1]{}
+\newcommand{\comment}[1]{{$\star$\sf\textbf{#1}$\star$}}
+\newcommand{\exnumber}[1]{\noindent\textbf{#1}}
+
+%new math symbols taking no arguments
+\newcommand\0{\mathbf{0}}
+\newcommand\CC{\mathbb{C}}
+\newcommand\FF{\mathbb{F}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\RR{\mathbb{R}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\bb{\mathbf{b}}
+\newcommand\kk{\Bbbk}
+\newcommand\mm{\mathfrak{m}}
+\newcommand\xx{\mathbf{x}}
+\newcommand\yy{\mathbf{y}}
+\newcommand\GL{\mathit{GL}}
+\newcommand\pset{\mathcal{P}}
+\newcommand\into{\hookrightarrow}
+\newcommand\nsub{\trianglelefteq}
+\newcommand\onto{\twoheadrightarrow}
+\newcommand\minus{\smallsetminus}
+\newcommand\goesto{\rightsquigarrow}
+
+% theorem environment
+\newtheorem*{theorem}{Theorem}
+
+%redefined math symbols taking no arguments
+\newcommand\<{\langle}
+\renewcommand\>{\rangle}
+\renewcommand\iff{\Leftrightarrow}
+\renewcommand\implies{\Rightarrow}
+
+%new math symbols taking arguments
+\newcommand\ol[1]{{\overline{#1}}}
+
+%redefined math symbols taking arguments
+\renewcommand\mod[1]{\ (\mathrm{mod}\ #1)}
+
+%roman font math operators
+\DeclareMathOperator\im{im}
+
+%for easy 2 x 2 matrices
+\newcommand\twobytwo[1]{\left[\begin{array}{@{}cc@{}}#1\end{array}\right]}
+
+%for easy column vectors of size 2
+\newcommand\tworow[1]{\left[\begin{array}{@{}c@{}}#1\end{array}\right]}
+
+% redefining \maketitle so that it has proper spacing
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begingroup
+  \setlength{\parskip}{0pt}   % kills the parskip effect inside the title block
+  \begin{center}
+    {\LARGE\bfseries \@title\par}
+    \vspace{1.5ex}
+    {\large \@author\par}
+    \vspace{0.75ex}
+    {\normalsize \@date\par}
+  \end{center}
+  \endgroup
+  \vspace{2ex}
+}
+\makeatother
+
+% makes sure that proofs within an itemized or enumerate environment 
+% maintain proper spacing between problem statements. 
+\makeatletter
+\BeforeBeginEnvironment{proof}{%
+  \par
+  \ifnum\@listdepth>0 \addvspace{\medskipamount}\fi
+}
+\AfterEndEnvironment{proof}{%
+  \ifnum\@listdepth>0 \addvspace{\medskipamount}\fi
+}
+\makeatother

@@ -1,0 +1,711 @@
+\documentclass[12pt]{article}
+
+\input{../../preamble.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\title{Introduction to Complex Numbers}
+	\author{Solutions by: raindrops\_drop}
+	\date{December 13, 2026}
+	\maketitle
+	
+	\section*{Exercises}
+	
+	\exnumber{1.} Express the following complex numbers in the form
+	$a + bi$.
+	\begin{enumerate}[label=(\alph*)]
+		\item $(2 + 3i) + (4 + i)$
+		\begin{equation*}
+			6 + 4i
+		\end{equation*}
+		
+		\item $\dfrac{2 + 3i}{4 + i}$
+		\begin{equation*}
+			\frac{11}{17} + \frac{10}{17}i
+		\end{equation*}	
+		
+		\item $\dfrac{1}{i} + \dfrac{3}{1 + i}$
+		\begin{equation*}
+			\frac{3}{2} - \frac{5}{2}i
+		\end{equation*}
+	\end{enumerate}
+	
+	\exnumber{2.} Express the following complex numbers in the form 
+	$a + bi$.
+	\begin{enumerate}[label=(\alph*)]
+		\item $(2 + 3i)(4 + i)$
+		\begin{equation*}
+			5 + 14i
+		\end{equation*}
+		\item $(8 + 6i)^2$
+		\begin{equation*}
+			28 + 96i
+		\end{equation*}
+		\item $\left(1 + \dfrac{3}{1 + i}\right)^2$
+		\begin{equation*}
+			4 - \frac{15}{2}i
+		\end{equation*}
+	\end{enumerate}
+	
+	\exnumber{3.} Find the solutions to $z^2 = 3 - 4i$.
+	
+	Making use of the formulas developed in this chapter, we have
+	\begin{align*}
+		\alpha &= \sqrt{\frac{3 + \sqrt{3^2 + (-4)^2}}{2}} & 
+		\beta &= \sqrt{\frac{-3 + \sqrt{3^2 + (-4)^2}}{2}} \\
+		\alpha &= \pm 2 & \beta &= \pm 1
+	\end{align*}
+	Since $b < 0$, we conclude $z = 2 - i$ and $z = -2 + i$ are the solutions
+	to $z^2 = 3 - 4i$.
+	
+	\exnumber{4.} Find the solutions to:
+	\begin{enumerate}[label=(\alph*)]
+		\item $(z + 1)^2 = 3 + 4i$
+		
+		Let $w = z + 1$ such that we have $w^2 = 3 + 4i$. As in problem 
+		\textbf{3.} we note that $a$ and $b$ are about the same, with just the
+		caveat of $b$ in this problem being equal to $-b$ in \textbf{3.} 
+		However, for our formula this does not affect the calculation of 
+		$\alpha$ and $\beta$. Thus, $\alpha = \pm 2$ and $\beta = \pm 1$.
+		Since in this case $b \geq 0$, we conclude that 
+		$w = 2 + i$ and $w = -2 - i$ are the solutions to $w^2 = 3 + 4i$.
+		
+		Since $w = z + 1$, we note $z = -3 - i$ and $z = 1 - i$ are solutions
+		to our original equation.
+		
+		\item $z^4 - i = 0$
+		Let $w = z^2$ such that $w^2 = i$. Using the formula for this 
+		chapter, we obtain
+		\begin{align*}
+			\alpha &= \sqrt{\frac{0 + \sqrt{0^2 + 1^2}}{2}} & 
+			\beta  &= \sqrt{\frac{-0 + \sqrt{0^2 + 1^2}}{2}} \\
+			\alpha &= \pm \frac{1}{\sqrt{2}} & \beta &= \pm \frac{1}{\sqrt{2}}
+		\end{align*}
+		Since $b \geq 0$, we conclude $w = \frac{1 + i}{\sqrt{2}}$ and 
+		$w = \frac{-1 -i}{\sqrt{2}}$ are the solutions to the equation
+		$w^2 = i$. Since $w = z^2$, we now look at the two equations 
+		\begin{align*}
+			z^2 &= \frac{1 + i}{\sqrt{2}} & 
+			z^2 &= \frac{-1 - i}{\sqrt{2}}
+		\end{align*}
+		Taking the first equation for our formula we obtain
+		\begin{align*}
+			\alpha &= \pm \frac{\sqrt{2 + \sqrt{2}}}{2} & 
+			\beta  &= \pm \frac{\sqrt{2 - \sqrt{2}}}{2}
+		\end{align*}
+		Since $b \geq 0$ we conclude that 
+		\begin{align*}
+			z &= \frac{\sqrt{2 + \sqrt{2}}}{2} + \frac{\sqrt{2 - \sqrt{2}}}{2}i & 
+			z &= -\frac{\sqrt{2 + \sqrt{2}}}{2} - \frac{\sqrt{2 - \sqrt{2}}}{2}i
+		\end{align*}
+		are solutions to the first equation. Similarly, for the second
+		equation of $z^2$ using our formula we obtain
+		\begin{align*}
+			\alpha &= \pm \frac{\sqrt{2 - \sqrt{2}}}{2} & 
+			\beta  &= \pm \frac{\sqrt{2 + \sqrt{2}}}{2}
+		\end{align*}
+		Since $b < 0$ for this equation, we conclude that 
+		\begin{align*}
+			z &= \frac{\sqrt{2 - \sqrt{2}}}{2} + \frac{\sqrt{2 + \sqrt{2}}}{2}i & 
+			z &= -\frac{\sqrt{2 - \sqrt{2}}}{2} - \frac{\sqrt{2 + \sqrt{2}}}{2}i
+		\end{align*}
+		are the solutions to the second equation. Thus, we've found all the 
+		solutions to $z^4 - i = 0$.
+	\end{enumerate}
+	
+	\exnumber{5.} Find the real and imaginary parts of the following, 
+	where $z = x + yi$.
+	\begin{enumerate}[label=(\alph*)]
+		\item $\dfrac{1}{z^2}$
+		\begin{align*}
+			\Re\left(\frac{1}{z^2}\right) &= \frac{x^2 - y^2}{(x^2 + y^2)^2} &
+			\Im\left(\frac{1}{z^2}\right) &= -\frac{2xy}{(x^2 + y^2)^2}
+		\end{align*}
+		\item $\dfrac{1}{3z + 2}$
+		\begin{align*}
+			\Re\left(\frac{1}{3z + 2}\right) &= \frac{3x + 2}{(3x + 2)^2 - 9y^2} &
+			\Im\left(\frac{1}{3z + 2}\right) &= \frac{-3y}{(3x + 2)^2 - 9y^2}
+		\end{align*}
+	\end{enumerate}
+	
+	\exnumber{6.} Find the real and imaginary parts of the following,
+	where $z = x + yi$.
+	\begin{enumerate}[label=(\alph*)]
+		\item $\dfrac{z + 1}{2z - 5}$
+		\begin{align*}
+			\Re\left(\frac{z + 1}{2z - 5}\right) &= 
+			\frac{x(2x - 3) - 5 + 2y^2}{(2x - 5)^2 - 4y^2} & 
+			\Im\left(\frac{z + 1}{2z - 5}\right) &=
+			\frac{-7y}{(2x - 5)^2 - 4y^2}
+		\end{align*}
+		\item $z^3$
+		\begin{align*}
+			\Re(z^3) &= x^3 - 3xy^2 & 
+			\Im(z^3) &= 3x^2y - y^3
+		\end{align*}
+	\end{enumerate}
+	
+	\exnumber{7.} Is it true that $\Re (zw) = (\Re z) (\Re w)$?
+	
+	This is not true in general. Let $z = a + bi$ and $w = c + di$.
+	Then,
+	\begin{equation*}
+		zw = (a + bi)(c + di) = ac - bd + (ad + bc)i.
+	\end{equation*}
+	So $\Re(zw) = ac - bd$, whereas $\Re(z)\Re(w) = ac$. In particular,
+	for the statement in this question to hold, either $b$ or $d$ or both
+	must be zero. In other words, at least one of $z$ and $w$ must be a real
+	number for this property to hold.
+	
+	\exnumber{8.} If $a$ is real and $z$ is complex, prove that 
+	$\Re (az) = a \Re(z)$ and that $\Im(az) = a\Im(z)$. Generally,
+	show that $\Re: \CC \to \RR$ is a real linear map; that is, 
+	$\Re(az + bw) = a\Re(z) + b\Re(w)$ for $a, b$ real and $z,w$ complex.
+	
+	\begin{proof}
+		Using the formula found in \textbf{7.} we note $\Re(zw) = ac - bd$
+		for complex numbers $z = a + bi$ and $w = c + di$. For this problem,
+		assume $z$ is a real number, i.e., $b = 0$. Thus,
+		\begin{equation*}
+			\Re(zw) = \Re(aw) = ac = a \Re(w).
+		\end{equation*}
+		
+		Similarly, from our work in \textbf{7.} we note $\Im(zw) = ad + bc$
+		for the same complex numbers $z$ and $w$. Once again, letting $z$
+		be a real number with $b = 0$ we note
+		\begin{equation*}
+			\Im(zw) = \Im(aw) = ad = a\Im(w).
+		\end{equation*}
+		
+		To prove that $\Re: \CC \to \RR$ is a linear map, we need now only 
+		show that $\Re(z + w) = \Re(z) + \Re(w)$ for $z,w \in \CC$.
+		If $z = a + bi$ and $w = c + di$, then $z + w = (a + c) + (b + d)i$.
+		Thus,
+		\begin{equation*}
+			\Re(z + w) = a + c = \Re(z) + \Re(w).
+		\end{equation*}
+		Therefore, we conclude $\Re$ is a linear map, since for 
+		$a, b \in \RR$ and $z, w \in \CC$ we have that 
+		\begin{equation*}
+			\Re(az + bw) = \Re(az) + \Re(bw) = a\Re(z) + b\Re(w).
+		\end{equation*}
+	\end{proof}
+	
+	\exnumber{9.} Show that $\Re(iz) = -\Im(z)$ and that $\Im(iz) = \Re(z)$
+	for any complex number $z$.
+	
+	\begin{proof}
+		Let $z \in \CC$ such that $z = a + bi$ for $a, b \in \RR$. Then,
+		$iz = -b + ai$ by the definition of a product of complex numbers.
+		Thus, 
+		\begin{align*}
+			\Re(iz) &= -b = -\Im(z) &
+			\Im(iz) &= a = \Re(z)
+		\end{align*}
+	\end{proof}
+	
+	\exnumber{10.} 
+	\begin{enumerate}[label = (\alph*)]
+		\item Fix a complex number $z = x + yi$ and consider the linear mapping
+		$\phi_z: \RR^2 \to \RR^2$ defined by $\phi_z(w) = z \cdot w$. Prove
+		that the matrix of $\phi_z$ in the standard basis of $\RR^2$ is 
+		given by 
+		$$
+		\begin{pmatrix}
+			x & -y \\
+			y & x
+		\end{pmatrix}
+		$$
+		
+		\begin{proof}
+			Let $w \in \CC$ such that $w = a + bi$ for $a, b \in \RR$.
+			Note then,
+			\begin{equation*}
+				z \cdot w = (x + yi)(a + bi) = (xa - yb) + (xb + ya)i.
+			\end{equation*}
+			Consider now the vector $(a, b) \in \RR^2$. Then 
+			\begin{equation*}
+				\begin{pmatrix}
+					x & -y \\
+					y & x
+				\end{pmatrix}
+				\begin{pmatrix}
+					a \\
+					b
+				\end{pmatrix} = 
+				\begin{pmatrix}
+					xa - yb \\
+					ya + xb
+				\end{pmatrix}
+			\end{equation*}
+			Note that matrix multiplying by the $2 \times 2$ matrix is 
+			equivalent to complex multiplying by $z$ a complex number $w$.
+		\end{proof}
+		\item Show that $\phi_{z_1z_2} = \phi_{z_1} \circ \phi_{z_2}$.
+		\begin{proof}
+			Let $z_1, z_2 \in \CC$ such that $z_1 = a + bi$ and $z_2 = c + di$
+			for $a,b,c,d \in \RR$. Then by part (a), 
+			\begin{align*}
+				\phi_{z_1} &=
+				\begin{pmatrix}
+					a & -b \\
+					b & a
+				\end{pmatrix} &
+				\phi_{z_2} &=
+				\begin{pmatrix}
+					c & -d \\
+					d & c
+				\end{pmatrix}
+			\end{align*}
+			are the matrices that define complex multiplying by $z_{1}$
+			and $z_2$ respectively. Then, we have the matrix product 
+			\begin{equation*}
+				\phi_{z_1} \circ \phi_{z_2} = 
+				\begin{pmatrix}
+					ac - bd & -(ad + bc) \\
+					ad + bc & ac - bd
+				\end{pmatrix}
+			\end{equation*}
+			Note $\phi_{z_1z_2}$ defines complex multiplying by $zw$,
+			which is equivalent to complex multiplying by 
+			$(ac - bd) + (ad + bc)i$. Hence,
+			$\phi_{z_1z_2} = \phi_{z_1} \circ \phi_{z_2}$.
+		\end{proof}
+	\end{enumerate}
+	
+	\exnumber{11.} Assuming that they work for real numbers, show that the 
+	nine rules given for a field also work for complex numbers.
+	
+	\begin{proof}
+		Let $z, w, s \in \CC$ such that $z = a + bi$, $w = c + di$, and 
+		$e + fi$ for $a,b,c,d,e,f \in \RR$.
+		
+		\begin{enumerate}
+			\item 
+			\begin{equation*}
+				z + w = (a + c) + (b + d)i = (c + a) + (d + b)i = w + z
+			\end{equation*}
+			
+			\item 
+			\begin{align*}
+				z + (w + s) &= (a + bi) + ((c + e) + (d + f)i) \\
+							&= (a + c + e) + (b + d + f)i \\
+							&= ((a + c) + (b + d)i) + (e + f)i \\
+							&= (z + w) + s
+			\end{align*}
+			
+			\item 
+			\begin{equation*}
+				z + 0 = (a + bi) + 0 = a + bi = z
+			\end{equation*}
+			
+			\item 
+			\begin{align*}
+				z + (-z) &= a + bi + (-a) + (-bi) \\ 
+						 &= (a - a) + (b - b)i \\
+						 &= 0
+			\end{align*}
+			
+			\item 
+			\begin{align*}
+				zw &= (a + bi)(c + di) \\
+				   &= (ac - bd) + (ad + bc)i \\
+				   &= (ca - db) + (da + cb)i \\
+				   &= (c + di)(a + bi) \\
+				   &= wz
+			\end{align*}
+			
+			\item 
+			\begin{align*}
+				(zw)s &= ((ac - bd) + (ad + bc)i)(e + fi) \\
+				&= (ace - bde - adf - bcf) + (acf - bdf + ade + bce)i
+			\end{align*}
+			
+			\begin{align*}
+				z(ws) &= (a + bi)((ce - df) + (cf + de)i) \\
+				&= (ace - bde - adf - bcf) + (acf - bdf + ade + bce)i
+			\end{align*}
+			
+			\begin{equation*}
+				(zw)s = z(ws)
+			\end{equation*}
+			
+			\item
+			\begin{equation*}
+				1z = 1(a + bi) = a + bi = z
+			\end{equation*}
+			
+			\item Let $z \neq 0$
+			\begin{align*}
+				z(z^{-1}) &= (a+bi) \cdot 
+						\left(\frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2}i \right) \\
+						  &= \frac{a^2 + b^2}{a^2 + b^2} + \frac{ab}{a^2 + b^2}i
+						  - \frac{ab}{a^2 + b^2} \\
+						  &= 1
+			\end{align*}
+			
+			\item 
+			\begin{align*}
+				z(w + s) &= (a + bi) ((c + e) + (d + f)i) \\
+						 &= a(c + e) - b(d + f) + a(d + f)i + b(c + e)i \\
+						 &= (ac - bd) + (ad + bc)i + (ae - bf) + (af + be)i \\
+						 &= zw + zs
+			\end{align*}
+		\end{enumerate}
+	\end{proof}
+	
+	\exnumber{12.} Using only the axioms for a field, give a formal
+	proof for the following:
+	\begin{enumerate}[label=(\alph*)]
+		\item $\dfrac{1}{z_1z_2} = \dfrac{1}{z_1} \cdot \dfrac{1}{z_2}$
+		\begin{proof}
+			Recall $\dfrac{1}{z} = z^{-1}$ for any complex number $z$. Thus,
+			$\dfrac{1}{z_1z_2} = (z_1z_2)^{-1}$. Hence, $(z_1z_2)^{-1}(z_1z_2) = 1$
+			by properties of a field. Similarly, note 
+			\begin{align*}
+				(z_1^{-1} z_2^{-1})(z_1z_2) &= (z_2^{-1} z_1^{-1})(z_1z_2) \\
+											&= z_2^{-1} (z_1^{-1}z_1)z_2 \\
+											&= z_2^{-1} z_2 \\
+											&= 1.
+			\end{align*}
+			Thus, $z_1^{-1}z_2^{-1}$ is also the inverse of $z_1z_2$.
+			Therefore, $z_1^{-1}z_2^{-1} = (z_1z_2)^{-1}$, which is equivalent
+			to the statement of this problem by definition.
+			
+		\end{proof}
+		\item $\dfrac{1}{z_1} + \dfrac{1}{z_2} = \dfrac{z_1 + z_2}{z_1z_2}$
+		\begin{proof}
+			By definition, $\dfrac{z_1 + z_2}{z_1z_2} = \dfrac{z_1}{z_1z_2} + 
+			\dfrac{z_2}{z_1z_2}$. Thus, note
+			\begin{align*}
+				\frac{z_1}{z_1z_2} + \frac{z_2}{z_1z_2} &= 
+				\left(\frac{z_1}{z_1} \cdot \frac{1}{z_2} \right) +
+				\left(\frac{z_2}{z_2} \cdot \frac{1}{z_1}\right) \\
+				&= \frac{1}{z_2} + \frac{1}{z_1} \\
+				&= \frac{1}{z_1} + \frac{1}{z_2}.
+			\end{align*}
+			Therefore, we conclude $\dfrac{1}{z_1} + \dfrac{1}{z_2} = 
+			\dfrac{z_1 + z_2}{z_1z_2}$.
+		\end{proof}
+	\end{enumerate}
+	
+	\exnumber{13.} Let $(x - yi)/(x + yi) = a + bi$. Prove that 
+	$a^2 + b^2 = 1$.
+	
+	\begin{proof}
+		Let $(x - yi)/(x + yi) = a + bi$. Then,
+		\begin{align*}
+			\frac{x - yi}{x + yi} &= \frac{x - yi}{x + yi} \cdot 
+			\frac{x - yi}{x - yi} \\
+								  &= \frac{(x - yi)^2}{x^2 + y^2} \\
+								  &= \frac{x^2 - y^2 - 2xyi}{x^2 + y^2}
+		\end{align*}
+		Thus, 
+		\begin{align*}
+			a &= \frac{x^2 - y^2}{x^2 + y^2} & 
+			b &- \frac{-2xy}{x^2 + y^2}
+		\end{align*}
+		Thus, $a^2 + b^2$ is equivalent to
+		\begin{align*}
+			\left(\frac{x^2 - y^2}{x^2 + y^2}\right)^2 + 
+			\left(\frac{-2xy}{x^2 + y^2}\right)^2 &= 
+			\frac{x^2 + y^2 - 2x^2y^2 + 4x^2y^2}{(x^2 + y^2)^2} \\
+			&= \frac{x^4 + 2x^2y^2 + y^4}{(x^2 + y^2)^2} \\
+			&= \frac{(x^2 + y^2)^2}{(x^2 + y^2)^2} \\
+			&= 1
+		\end{align*}
+	\end{proof}
+	
+	\exnumber{14.} Prove the binomial theorem for complex numbers; 
+	that is, letting $z, w$ be complex numbers and $n$ be a positive integer,
+	$$
+	(z + w)^n = z^n + \binom{n}{1} z^{n - 1}w + \binom{n}{2} z^{n - 2}w^2
+	+ \cdots + \binom{n}{n}w^n
+ 	$$
+ 	where 
+ 	$$
+ 	\binom{n}{r} = \frac{n!}{r!(n - r)!}
+ 	$$
+ 	Use induction on $n$.
+ 	
+ 	\begin{proof}
+ 		Let $z, w \in \CC$ and $n = 1$. Then, $(z + w)^n = 
+ 		z^n + \binom{n}{n}w^n$ since $n = 1$. Now consider the case 
+ 		$n = 2$, then $(z + w)^2 = z^2 + 2zw + w^2$. Note 
+ 		\begin{equation*}
+ 			z^2 + 2zw + w^2 = z^2 + \binom{2}{1} z^{2 - 1}w + \binom{2}{2} w^2.
+ 		\end{equation*}
+ 		Assume for the purposes of induction that 
+ 		\begin{equation*}
+ 			(z + w)^n = z^n + \binom{n}{1} z^{n - 1}w + \binom{n}{2} z^{n - 2}w^2
+ 			+ \cdots + \binom{n}{n}w^n
+ 		\end{equation*}
+ 		holds for some $n \in \NN$ such that $n \geq 2$. Considering now 
+ 		$n + 1$ we have 
+ 		\begin{align*}
+ 			(z + w)^{n + 1} &= (z + w)^n(z + w) \\
+ 							&= \left(z^n + \binom{n}{1} 
+ 							z^{n - 1}w + \binom{n}{2} z^{n - 2}w^2
+ 							+ \cdots + \binom{n}{n}w^n\right) (z + w) \\
+ 							&=\begin{aligned}
+ 								&z^{n + 1} + \left(1 + \binom{n}{1}\right)z^nw 
+ 								+ \left(\binom{n}{1} + \binom{n}{2}\right)
+ 								z^{n-1}w^2 + \cdots + \\ &\left(\binom{n}{n} + 
+ 								\binom{n}{n-1} zw^n\right) + w^{n+1}
+ 							\end{aligned} \\
+ 							&= z^{n + 1} + \binom{n + 1}{1}z^{n}w + 
+ 							\binom{n + 1}{2}z^{n-2}w^2 + \cdots +
+ 							\binom{n + 1}{n} zw^{n} + w^{n + 1} \\
+ 							&= (z + w)^{n + 1}
+ 		\end{align*}
+ 	\end{proof}
+ 	
+ 	\exnumber{15.} Show that $z$ is real if and only if $\Re(z) = z$.
+ 	
+ 	\begin{proof}
+ 		Let $z \in \CC$. Assume $z \in \RR$, then $z = a + bi$ such that 
+ 		$b = 0$. Thus, $z = a = \Re(z)$. Now assume that $\Re(z) = z$.
+ 		Since $z$ is a complex number, $z = a + bi$ for some $a, b \in \RR$.
+ 		In particular, $\Re(z) = a$ and by assumption $z = a$. Hence, $b = 0$
+ 		implying that $z$ is a real number.
+ 	\end{proof}
+ 	
+ 	\exnumber{16.} Prove that, for any integer $k$,
+ 	$$
+ 	i^{4k} = 1, \hspace{5mm} i^{4k + 1} = i, \hspace{5mm}
+ 	i^{4k + 2} = -1, \hspace{5mm} i^{4k + 3} = -i.
+ 	$$
+ 	Show how this result gives a formula for $i^n$ for all $n$ by
+ 	writing $n = 4k + j$, $0 \leq j \leq 3$.
+ 	
+ 	\begin{proof}
+ 		Let $k \in \ZZ$. 
+ 		\begin{align*}
+ 			i^{4k} &= (i^4)^k = 1^k = 1 \\
+ 			i^{4k + 1} &= (i^{4k}) \cdot i = 1 \cdot i = i \\
+ 			i^{4k + 2} &= (i^{4k}) \cdot i^2 = 1 \cdot (-1) = -1 \\
+ 			i^{4k + 3} &= (i^{4k}) \cdot i^3 = 1 \cdot i^2(i) = -i
+ 		\end{align*}
+ 		Let $n \in \ZZ$, note $n \equiv j \mod 4$ for $0 \leq j \leq 3$.
+ 		In particular, $n = 4k + j$ for some $k \in \ZZ$. Thus,
+ 		\begin{equation*}
+ 			i^n = i^{4k+j}
+ 		\end{equation*}
+ 		where $i^n = 1$ if $j = 0$, $i^n = i$ if $j = 1$, $i^n = -1$ if $j = 2$,
+ 		and $i^n = -i$ if $j = 3$.
+ 	\end{proof}
+ 	
+ 	\exnumber{17.} Simplify the following:
+ 	\begin{enumerate}[label=(\alph*)]
+ 		\item $(1 + i)^4$
+ 		\begin{align*}
+ 			(1 + i)^4 &= (1 + i)^2 (1 + i)^2 \\
+ 					  &= (2i)(2i)\\
+ 					  &= -4
+ 		\end{align*}
+ 		\item $(-i)^{-1}$
+ 		\begin{align*}
+ 			(-i)^{-1} &= \frac{-1}{i} \\
+ 					  &= \frac{-1}{i} \cdot \frac{-i}{-i} \\
+ 					  &= \frac{i}{1} \\
+ 					  &= i
+ 		\end{align*}
+ 	\end{enumerate} 
+ 	
+ 	\exnumber{18.} Simplify the following:
+ 	\begin{enumerate}[label=(\alph*)]
+ 		\item $(1 - i)^{-1}$
+ 		\begin{align*}
+ 			(1 - i)^{-1} &= \frac{1}{1 - i} \\
+ 						 &= \frac{1}{1 - i} \cdot \frac{1 + i}{1 + i} \\
+ 						 &= \frac{1 + i}{2} \\
+ 						 &= \frac{1}{2} + \frac{i}{2}
+ 		\end{align*}
+ 		\item $\dfrac{1 + i}{1 - i}$
+ 		\begin{align*}
+ 			\frac{1 + i}{1 - i} &= (1 + i)(1 - i)^{-1} \\
+ 								&= (1 + i)\left(\frac{1}{2} + \frac{i}{2}\right) \\
+ 								&= i
+ 		\end{align*}
+ 	\end{enumerate}
+ 	
+ 	\exnumber{19.} Simplify the following:
+ 	\begin{enumerate}[label=(\alph*)]
+ 		\item $\sqrt{1 + \sqrt{i}}$
+ 		
+ 		Let $z^2 = i$, then 
+ 		\begin{align*}
+ 			\alpha &= \frac{\sqrt{2}}{2} &
+ 			\beta  &= \frac{\sqrt{2}}{2}
+ 		\end{align*}
+ 		Since $b \geq 0$,
+ 		\begin{equation*}
+ 			z = \pm \left(\frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2}i\right)
+ 		\end{equation*}
+ 		
+ 		Using the first solution, note
+ 		\begin{equation*}
+ 			z + 1 = \frac{2 + \sqrt{2}}{2} + \frac{\sqrt{2}}{2} i
+ 		\end{equation*}
+ 		Define $w^2 = z + 1$, then 
+ 		\begin{align*}
+ 			\alpha &= \sqrt{\dfrac{\dfrac{2 + \sqrt{2}}{2} + 
+ 					\sqrt{\dfrac{(2 + \sqrt{2})^2}{4} + \dfrac{1}{2}}}{2}} \\
+ 				   &= \sqrt{\dfrac{\dfrac{2 + \sqrt{2}}{2} + 
+ 				   	\sqrt{\dfrac{8 + 4\sqrt{2}}{4}}}{2}} \\
+ 			   	   &= \dfrac{\sqrt{2 + \sqrt{2} + 2\sqrt{2 + \sqrt{2}}}}{2}
+ 		\end{align*}
+ 		Similarly, 
+ 		\begin{equation*}
+ 			\beta = \dfrac{\sqrt{-2 - \sqrt{2} + 2\sqrt{2 + \sqrt{2}}}}{2}
+ 		\end{equation*}
+ 		Thus, since $b \geq 0$
+ 		\begin{equation*}
+ 			w = \pm \left(\dfrac{\sqrt{2 + \sqrt{2} + 2\sqrt{2 + \sqrt{2}}}}{2} +
+ 			 \dfrac{\sqrt{-2 - \sqrt{2} + 2\sqrt{2 + \sqrt{2}}}}{2}i\right)
+ 		\end{equation*}
+ 		Using our second solution for $z$, note 
+ 		\begin{equation*}
+ 			z + 1 = \frac{2 - \sqrt{2}}{2} - \frac{\sqrt{2}}{2} i
+ 		\end{equation*}
+ 		
+ 		Define $w^2 = z + 1$. Hence,
+ 		\begin{align*}
+ 			\alpha &= \frac{\sqrt{2 - \sqrt{2} + 2 \sqrt{2 - \sqrt{2}}}}{2} &
+ 			\beta  &= \frac{\sqrt{-2 + \sqrt{2} + 2 \sqrt{2 - \sqrt{2}}}}{2}
+ 		\end{align*}
+ 		Since $b < 0$,
+ 		\begin{equation*}
+ 			w = \pm \left(\frac{\sqrt{2 - \sqrt{2} + 2 \sqrt{2 - \sqrt{2}}}}{2} -
+ 			 \frac{\sqrt{-2 + \sqrt{2} + 2 \sqrt{2 - \sqrt{2}}}}{2} i\right)
+ 		\end{equation*}
+ 		
+ 		Thus, we conclude that the solutions to $\sqrt{1 + \sqrt{i}}$ are 
+ 		exactly the four solutions for $w$ that we have found. 
+ 		
+ 		\item $\sqrt{1 + i}$
+ 		\begin{align*}
+ 			\alpha &= \sqrt{\frac{1 + \sqrt{2}}{2}} & 
+ 			\beta &= \sqrt{\frac{-1 + \sqrt{2}}{2}}
+ 		\end{align*}
+ 		Since $b \geq 0$, 
+ 		\begin{align*}
+ 			\sqrt{1 + i} = \pm \left(\sqrt{\frac{1 + \sqrt{2}}{2}} + 
+ 			\sqrt{\frac{-1 + \sqrt{2}}{2}}i\right)
+ 		\end{align*}
+ 		
+ 		\item $\sqrt{\sqrt{-i}}$
+ 		
+ 		We first find $\sqrt{-1}$. 
+ 		\begin{align*}
+ 			\alpha &= \sqrt{\frac{2 + \sqrt{2}}{2}} & 
+ 			\beta  &= \sqrt{\frac{2 - \sqrt{2}}{2}}
+ 		\end{align*}
+ 		Thus, since $b < 0$
+ 		\begin{equation*}
+ 			\sqrt{-i} = \pm \left(\sqrt{\frac{2 + \sqrt{2}}{2}} -
+ 			\sqrt{\frac{2 - \sqrt{2}}{2}} i \right)
+ 		\end{equation*}
+ 		Now, to find the solutions to $\sqrt{\sqrt{-i}}$ we must find
+ 		the square roots for each of the solutions to $\sqrt{-i}$.
+ 		
+ 		For the first solution note $b < 0$ and 
+ 		\begin{align*}
+ 			\alpha_1 &= \frac{\sqrt{2 + \sqrt{2}}}{2} & 
+ 			\beta_1  &= \frac{\sqrt{2 - \sqrt{2}}}{2}
+ 		\end{align*}
+ 		For the second solution note $b \geq 0$ and 
+ 		\begin{align*}
+ 			\alpha_2 &= \frac{\sqrt{2 - \sqrt{2}}}{2} & 
+ 			\beta_2  &= \frac{\sqrt{2 + \sqrt{2}}}{2}
+ 		\end{align*}
+ 		Thus, the solutions to $\sqrt{\sqrt{-i}}$ are 
+ 		\begin{align*}
+ 			& \pm \left(\frac{\sqrt{2 + \sqrt{2}}}{2} - 
+ 			\frac{\sqrt{2 - \sqrt{2}}}{2} i\right), &
+ 			& \pm \left(\frac{\sqrt{2 - \sqrt{2}}}{2} + 
+ 			\frac{\sqrt{2 + \sqrt{2}}}{2} i\right) 
+ 		\end{align*}
+ 	\end{enumerate}
+ 	
+ 	\exnumber{20.} Show that the following rules uniquely determine
+ 	complex multiplication on $\CC = \RR^{2}$:
+ 	\begin{enumerate}[label=(\alph*)]
+ 		\item $(z_1 + z_2)w = z_1w + z_2w$
+ 		\item $z_1z_2 = z_2z_1$
+ 		\item $i \cdot i = -1$
+ 		\item $z_1(z_2z_3) = (z_1z_2)z_3$
+ 		\item If $z_1$ and $z_2$ are real, $z_1 \cdot z_2$ is the 
+ 		usual product of real numbers
+ 	\end{enumerate}
+ 	
+ 	\begin{proof}
+ 		Let $\star$ be a binary operation on $\RR^2$ such that 
+ 		it follows rules (a)-(e). Define $i = (0, 1)$ be a vector 
+ 		in $\RR^2$. In particular, the complex number $a + b\star i$ will 
+ 		correspond to the vector $(a, b)$ in $\RR^2$. Furthermore, 
+ 		complex addition is exactly the same as vector addition. 
+ 		
+ 		We first show that $(a, 0) \star (b, c)$ is equivalent to the 
+ 		vector $(ab, ac)$. Define $a = (a, 0)$ and $b + c\star i = (b, c)$.
+ 		Then, by rules (a) and (b)
+ 		$$
+ 		a \star (b + c \star i) = a \star b + a \star (c \star i)
+ 		$$ 
+ 		Since $a$ and $b$ are a real number, i.e. $a = (a, 0)$ and $b = (b,0)$,
+ 		$$
+ 		a \star (b + c \star i) = ab + a \star (c \star i)
+ 		$$
+ 		By rule (d),
+ 		$$
+ 		a \star (b + c \star i) = ab + (a \star c) \star i
+ 		$$
+ 		$$
+ 		a \star (b + c \star i) = ab + (ac) \star i
+ 		$$
+ 		In particular, $ab = (ab, 0)$, $ac = (ac, 0)$ and thus 
+ 		$(ac)\star i = (0, ac)$ This last step is true since 
+ 		$(ac) \star i = (0, ac)$ by definition and 
+ 		$a\star (c \star i) = a \star (0, c)$,
+ 		and by rule (d), $(ac) \star i = a \star (c\star i)$.
+ 		
+ 		Let $z, w \in \CC$ such that $z = a + b\star i$ and $w = c + d\star i$.
+ 		In particular, $z$ and $w$ are the vectors $(a, b)$ and $(c, d)$
+ 		in $\RR$. Consider now $z \star w$, which by rule (a) is equivalent to
+ 		$$
+ 		a\star (c + d\star i) + (b\star i)(c + d\star i).
+ 		$$
+ 		Using rules (a), (d), and (b)
+ 		$$
+ 		a\star c + (a\star d)\star i + (b\star c)\star i + (b\star d)\star
+ 		(i \star i).
+ 		$$
+ 		Furthermore, by rule (c) and our earlier result about $\star$ for 
+ 		real numbers
+ 		$$
+ 		ac + (ad)\star i + (bc)\star i + (bd)(-1).
+ 		$$
+ 		Using rule (a) once again we get
+ 		$$
+ 		ac + (ad + bc)\star i - bd.
+ 		$$
+ 		Rearranging using the associativity and commutativity of real 
+ 		number summation
+ 		$$
+ 		z \star w = (ac - bd) + (ad + bc)\star i.
+ 		$$
+ 		By definition, $(ac - bd) + (ad + bc) \star i$ is the same 
+ 		as the vector $(ac - bd, ad + bc) \in \RR^2$.
+ 		Note then that the above formula is exactly the definition of 
+ 		complex multiplication. Hence, we conclude that complex 
+ 		multiplication is uniquely determined by rules (a) through (e).
+ 		Since $\star$ was an arbitrary binary operation on $\RR^2$ that 
+ 		follows rules (a)-(e) we conclude that the rules uniquely define
+ 		complex multiplication.
+ 	\end{proof}
+	
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end{document}%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
